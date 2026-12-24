@@ -1,6 +1,6 @@
 =========== Track DotNet Intake 47
 Abdulrahman Essam Farouk Mohamed Elsayed
-<<<<<<< HEAD
+
 Nada Osama Ahmed Ali Sholak
 Mohamed Abo L Eneen Ali Elsharkawy
 Abdulrahman Essam Farouk Mohamed Elsayed
@@ -13,4 +13,4 @@ dalia atef ismael amer
 Mayada Mohamed Hassan Ayad
 =======
 Nouran Ahmed Mohammed Tawfik Ainshouka
->>>>>>> 87b4301 (docs(names files):add myName to names file)
+
