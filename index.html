@@ -1,18 +1,193 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Version Control</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <nav>
-      <section>
-        <li>about</li>
-        <li>Search</li>
-        <li>Home</li>
-      </section>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  
+ <body>
+    <h1>Contact Us</h1>
+    <form>
+      <div>
+        <label for="name">Name:</label><br />
+        <input type="text" id="name" name="name" required />
+      </div>
+
+      <div>
+        <label for="email">Email:</label><br />
+        <input type="email" id="email" name="email" required />
+      </div>
+
+      <div>
+        <label for="message">Message:</label><br />
+        <textarea id="message" name="message" rows="5" required></textarea>
+      </div>
+      <button type="submit">Send Message</button>
+    </form>
+
+<!-- Start About Section --> 
+<section id="about">
+    <h2>About Us</h2>
+
+    <p>
+        Welcome to our Git and GitHub project.
+        This project is designed to help developers
+        collaborate, manage source code, and track changes
+        using version control.
+    </p>
+
+    <h3>Our Mission</h3>
+    <p>
+        Our mission is to improve teamwork, simplify
+        development workflows, and help developers
+        build high-quality software together.
+    </p>
+
+    <h3>What We Do</h3>
+    <ul>
+        <li>Manage source code using Git.</li>
+        <li>Collaborate through GitHub.</li>
+        <li>Create and manage feature branches.</li>
+        <li>Review code using Pull Requests.</li>
+        <li>Track changes and resolve conflicts.</li>
+    </ul>
+
+    <h3>Our Values</h3>
+    <ul>
+        <li>Teamwork</li>
+        <li>Continuous Learning</li>
+        <li>Clean Code</li>
+        <li>Responsibility</li>
+        <li>Collaboration</li>
+    </ul>
+</section>
+<!-- End About Section -->
+
+<!-- Start Cards Section -->
+<style>
+  .cards-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+  }
+
+  .card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    width: 280px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+
+  .card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+  }
+
+  .card-content {
+    padding: 15px;
+  }
+
+  .card-content h3 {
+    margin: 0 0 10px;
+    color: #333;
+  }
+
+  .card-content p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+</style>
+
+<section class="cards-container">
+  <div class="card">
+    <img src="imgs/img1.jpg" alt="Image 1">
+    <div class="card-content">
+      <h3>Card One</h3>
+      <p>Short description for the first card goes here.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="imgs/img2.jpg" alt="Image 2">
+    <div class="card-content">
+      <h3>Card Two</h3>
+      <p>Short description for the second card goes here.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="imgs/img3.jpg" alt="Image 3">
+    <div class="card-content">
+      <h3>Card Three</h3>
+      <p>Short description for the third card goes here.</p>
+    </div>
+  </div>
+</section>
+<!-- End Cards Section -->
+
+<!-- Start Register Form -->
+ <form>
+
+        <label>Full Name:</label>
+        <input type="text" name="fullname" placeholder="Enter your name">
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter your email">
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password" placeholder="Enter password">
+        <br><br>
+
+        <label>Confirm Password:</label>
+        <input type="password" name="confirmPassword" placeholder="Confirm password">
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob">
+        <br><br>
+
+        <label>Country:</label>
+        <select name="country">
+            <option>Choose Country</option>
+            <option>Egypt</option>
+            <option>USA</option>
+            <option>UK</option>
+        </select>
+        <br><br>
+
+        <input type="checkbox" name="terms">
+        I agree to the Terms and Conditions
+        <br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Clear</button>
+
+    </form>
+ <!-- End Register Form --> 
+
+     <nav>
+        <section>
+            <li>about</li>
+            <li>Search</li>
+            <li>Home</li>
+        </section>
     </nav>
 
     <section class="about">
@@ -29,4 +204,32 @@
       Listen to Surah Al-Fatiha Now
     </audio>
   </body>
+</html>
+    <!-- All Users -->
+<section id="all-users">
+  <h2>All Users</h2>
+  <table border="1">
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Email</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>Ahmed Ali</td>
+      <td>ahmed@example.com</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Sara Mohamed</td>
+      <td>sara@example.com</td>
+    </tr>
+       <tr>
+      <td>3</td>
+      <td>Mohamed</td>
+      <td>Mohamed@example.com</td>
+    </tr>
+  </table>
+</section>
+</body>
 </html>
