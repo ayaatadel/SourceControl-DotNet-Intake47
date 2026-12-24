@@ -1,4 +1,5 @@
-=== Brenches 
+=== Brenches  : it refere to features that you work
+branchName : type-feature
  -- list all branches : git branches
      ** git branch     > local branches
      ** git branch -a  > all branches
