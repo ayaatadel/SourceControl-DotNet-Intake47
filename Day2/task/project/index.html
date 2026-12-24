@@ -7,7 +7,22 @@
 </head>
 <body>
   
- <body>
+  <!-- Start Login Form -->
+  <section>
+    <form>
+    <div>
+      <label for="username">Username:</label><br />
+      <input type="text" id="username" name="username" required />
+    </div>
+    <div>
+      <label for="password">Password:</label><br />
+      <input type="password" id="password" name="password" required />
+    </div>
+    <button type="submit">Login</button>
+  </form>
+  </section>
+  <!-- End Login Form -->
+
     <h1>Contact Us</h1>
     <form>
       <div>
@@ -64,6 +79,43 @@
     </ul>
 </section>
 <!-- End About Section -->
+
+<!-- Start All Users  -->
+<section id="all-users">
+    <h2>All Users</h2>
+    <table border="1" cellpadding="8">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Role</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Ahmed Ali</td>
+          <td>ahmed@example.com</td>
+          <td>Admin</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Sara Mohamed</td>
+          <td>sara@example.com</td>
+          <td>User</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Omar Hassan</td>
+          <td>omar@example.com</td>
+          <td>User</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+<!-- End All Users  -->
 
 <!-- Start Cards Section -->
 <style>
