@@ -5,7 +5,6 @@ Nada Osama Ahmed Ali Sholak
 Mohamed Abo L Eneen Ali Elsharkawy
 Mohamed Abdelaziz Mohamed Abdelaziz
 Momen Ashmawy Mohamed Khudair
-<<<<<<< HEAD
 Ahmed Metwally Ali Abo Elfadl
 dalia atef ismael amer
 Mayada Mohamed Hassan Ayad
@@ -21,4 +20,4 @@ Mayada Mohamed Hassan Ayad
 Rahma Hamdy ElMehrat
 abdelhamid mohamed
 Nourhan Atef Morsi 
->>>>>>> 75d1ddf15a0e3ebe4e7b752f746015dfcbd00df1
+
