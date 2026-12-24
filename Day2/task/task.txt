@@ -1,10 +1,10 @@
 1- in File Names.txt : write your name and be careful to not delete any name In File
 
--- create branch and push it to this repo and handel branch name with feature name in file index-tasks.txt
+-- create branch and push it to this repo and handle branch name with feature name in file index-tasks.txt
 
-2-  create organization and add team memebers in team file and handel rules to every one in your team 
+2-  create organization and add team members in team file and handle rules to every one in your team 
 
--- add me as owner in your organzation and ownwer in team
+-- add me as owner in your organization and owner in team
 
 -- create 3 issue in repo on organization and assign each issue to member 
 
