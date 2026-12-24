@@ -1,4 +1,19 @@
 =========== Track DotNet Intake 47
-Momen Ashmawy Mohamed Khudair
-Mohamed Abo L Eneen Ali Elsharkawy
 Abdulrahman Essam Farouk Mohamed Elsayed
+<<<<<<< HEAD
+Rania Mohamed Abdullatif Saad
+=======
+salma kamal salim
+Nada Osama Ahmed Ali Sholak
+Mohamed Abo L Eneen Ali Elsharkawy
+Mohamed Abdelaziz Mohamed Abdelaziz
+dalia atef ismael amer
+Nouran Ahmed Mohammed Tawfik Ainshouka
+Mahmoud Islam Mahmoud Ali Saleh
+Mayada Mohamed Hassan Ayad
+Rahma Hamdy ElMehrat
+<<<<<<< HEAD
+>>>>>>> b4d4e3973bb97760d36f37d3ee8451fa9bcd1a6b
+=======
+Nourhan Atef Morsi 
+>>>>>>> c1ce194135efb8e9657971214995adf170c68f0e
