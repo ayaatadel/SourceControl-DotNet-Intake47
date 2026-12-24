@@ -1,0 +1,18 @@
+1	Abdelhamid Mohamed Abdelhamid           ==> nav bar 
+2	Abdulrahman Essam Farouk Mohamed Elsayed ==> about
+3	Ahmed Metwally Abo Elfadl                 ==>  cards 
+4	ahmed mohamed elsayed gomaa                ==> video
+5	Dalia Atef Ismael Amer                      ==> aduio
+6	Mahmoud Islam Mahmoud Ali                    ==> location
+7	Mayada Mohamed Hassan Ayad                    ==> article
+8	Mohamed Abdelaziz Mohamed Abdelaziz Metwally  ==> imgs
+9	Mohamed Abo L Eneen Ali Elsharkawy           ==> contact us
+10	Momen Ashmawy Mohamed Khudair              ====> login form
+11	Nada Osama Ahmed Ali Sholak                 ====> register form
+12	Nouran Ahmed Mohammed Tawfik Ainshouka     ======> all categories
+13	Nourhan Atef Morsi                         =======> all users
+14	Omar Mohamed Abdelraouf                    ========>  all products
+15	Omnia saad mahmoud                         ========>  user details
+16	Rahma Hamdy Elmehrat                       ====> category details
+17	Rania Mohamed Abdullatif  Saad             ====>  product details
+18	Salma Kamal Salim                         ========> footer

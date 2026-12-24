@@ -1,0 +1,11 @@
+1- in File Names.txt : write your name and be careful to not delete any name In File
+
+-- create branch and push it to this repo and handel branch name with feature name in file index-tasks.txt
+
+2-  create organization and add team memebers in team file and handel rules to every one in your team 
+
+-- add me as owner in your organzation and ownwer in team
+
+-- create 3 issue in repo on organization and assign each issue to member 
+
+3- take fork from this repo and add folder  that has screen from ssh key that you create ,  and ask pull request to add it to my repo https://github.com/ayaatadel/dotNet_fork_task.git 

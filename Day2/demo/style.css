@@ -2,4 +2,17 @@ section{
     text-align: end;
     color: red;
     justify-content: space-around;
+}p{
+    color:yellow;
+    margin: 10;
+    text-align: calc();
+    justify-content: flex-start;
+}
+p:hover{
+color:white;
+padding: 20;
+}
+section{
+    color:white;
+    background-color: black;
 }
